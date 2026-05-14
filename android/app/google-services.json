@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "651643699950",
+    "project_id": "smartbuild-68507",
+    "storage_bucket": "smartbuild-68507.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:651643699950:android:cd1602065f3784119829ff",
+        "android_client_info": {
+          "package_name": "com.example.smartbuildapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC4pVDieUq9Kq5aCIoYtTSXxcfgX2LUEX8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:651643699950:android:f96407ab784bd6a89829ff",
+        "android_client_info": {
+          "package_name": "com.example.smartbuildpro"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC4pVDieUq9Kq5aCIoYtTSXxcfgX2LUEX8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
